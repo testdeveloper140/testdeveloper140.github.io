@@ -42,6 +42,13 @@
     h3{font-size:24px;margin:0 0 7px}.status{font-size:11px;font-weight:800;letter-spacing:.8px;padding:6px 9px;border-radius:99px;background:#173e38;color:#7cf0c5;white-space:nowrap}.status.soon{background:#3b3157;color:#d2c5ff}
     .app-content p{color:var(--muted);margin:8px 0 18px}.tags{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}.tag{font-size:11px;color:#d9ddf0;background:#ffffff0d;border:1px solid var(--line);padding:5px 9px;border-radius:99px}
     .app-link{font-weight:800;color:var(--cyan);font-size:13px}.app-link span{margin-left:5px}
+
+    .play-icon{width:124px;height:124px;object-fit:cover;border-radius:27px;box-shadow:0 18px 35px #0008;border:1px solid #ffffff30}
+    .app-visual.match{background:radial-gradient(circle at 50% 55%,#8d48e766,transparent 48%),linear-gradient(135deg,#33215f,#1c2850)}
+    .app-visual.tap{background:radial-gradient(circle at 50% 55%,#ed8b4266,transparent 48%),linear-gradient(135deg,#48235e,#182b53)}
+    .app-visual.brain{background:radial-gradient(circle at 50% 55%,#ffad3566,transparent 48%),linear-gradient(135deg,#503019,#292044)}
+    .app-card .app-content{min-height:260px;display:flex;flex-direction:column}
+    .app-card .app-link{margin-top:auto;display:inline-block;padding-top:4px}
     .features{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}
     .feature{padding:22px;border:1px solid var(--line);border-radius:18px;background:#ffffff06}.feature b{display:block;margin:10px 0 4px}.feature p{font-size:13px;color:var(--muted);margin:0}
     .feature-icon{font-size:25px}
@@ -87,7 +94,7 @@
     </section>
 
     <section id="apps">
-      <div class="section-head"><div><div class="eyebrow">The collection</div><h2>Our apps & games</h2><p>Projects available now and worlds currently in development.</p></div></div>
+      <div class="section-head"><div><div class="eyebrow">The collection</div><h2>Our apps & games</h2><p>Explore our released mobile games and projects currently in development.</p></div></div>
       <div class="apps">
         <article class="app-card">
           <div class="app-visual kingdom"><span class="visual-label">Available on Android</span><div class="symbol">🏰</div></div>
@@ -105,6 +112,33 @@
             <p>Survive an intense arena, face dangerous enemies, collect upgrades, and use a rewind ability to turn the tide.</p>
             <div class="tags"><span class="tag">Action survival</span><span class="tag">Arena combat</span><span class="tag">Roguelite upgrades</span><span class="tag">Time rewind</span></div>
             <span class="app-link">Currently in development</span>
+          </div>
+        </article>
+        <article class="app-card">
+          <div class="app-visual match"><span class="visual-label">Available on Android</span><img class="play-icon" src="https://play-lh.googleusercontent.com/ac5n7EGWPP-U9g0S1m2WV1Jxy8Vf2Pf0k3A5uIYB48CsQNV86kfscGNSF79Jcewo_yEwQHHhV8qne0mDpcBPOpM=w240-h480" alt="Emoji Match Madness app icon" loading="lazy"></div>
+          <div class="app-content">
+            <div class="app-top"><div><h3>Emoji Match Madness</h3></div><span class="status">LIVE</span></div>
+            <p>Get ready for Emoji Match Madness — the ultimate emoji puzzle adventure! Test your memory, speed, and strategy as you match adorable emojis across hundreds of exciting levels. Unlock unique themes, earn power-ups, and climb your way to emoji mastery!</p>
+            <div class="tags"><span class="tag">Emoji matching</span><span class="tag">Memory & focus</span><span class="tag">Power-ups</span><span class="tag">Puzzle</span></div>
+            <a class="app-link" href="https://play.google.com/store/apps/details?id=com.garaitapas2atgmaildotcom.emojimatchmadness" target="_blank" rel="noopener">Find on Google Play <span>↗</span></a>
+          </div>
+        </article>
+        <article class="app-card">
+          <div class="app-visual tap"><span class="visual-label">Available on Android</span><img class="play-icon" src="https://play-lh.googleusercontent.com/t1qrHZZ_JgkdGngzumxmaySoA2e92nXsAQXxMHDxt8x7Ck5Ojoz8zWvAwIDUn4p1UpAjyKgl2fZtdU0nvnx0ww=w240-h480" alt="Emoji Tap Madness app icon" loading="lazy"></div>
+          <div class="app-content">
+            <div class="app-top"><div><h3>Emoji Tap Madness</h3></div><span class="status">LIVE</span></div>
+            <p>Emoji Tap Madness is an exciting educational and funny tap game that tests your focus, reflexes, and brainpower — all while keeping you smiling with hilarious emojis! Tap the correct emoji before time runs out, avoid tricky look-alikes, and progress through increasingly challenging levels.</p>
+            <div class="tags"><span class="tag">Fast-paced tapping</span><span class="tag">Reflexes</span><span class="tag">Multiple modes</span><span class="tag">Offline play</span></div>
+            <a class="app-link" href="https://play.google.com/store/apps/details?id=com.garaitapas2atgmaildotcom.emojitapmadness" target="_blank" rel="noopener">Find on Google Play <span>↗</span></a>
+          </div>
+        </article>
+        <article class="app-card">
+          <div class="app-visual brain"><span class="visual-label">Available on Android</span><img class="play-icon" src="https://play-lh.googleusercontent.com/0oAoaU0YY-4sehvTOy3IMi0DKqF8peULoMmPgue_Pp8xvpO8N0Cn0DlcFCfCxPjaa0XHI_wmuXPnkxcvuDJzg_c=w240-h480" alt="Brain Tap Tiles app icon" loading="lazy"></div>
+          <div class="app-content">
+            <div class="app-top"><div><h3>Brain Tap Tiles</h3></div><span class="status">LIVE</span></div>
+            <p>Brain Tap Tiles is a fast-paced, stylish puzzle game designed to train your brain while keeping things fun and relaxing. Tap, match, and solve emoji-based tile puzzles as you progress through increasingly challenging levels. Every level introduces new twists, mechanics, and goals to keep your mind sharp and engaged.</p>
+            <div class="tags"><span class="tag">Tile puzzles</span><span class="tag">Memory & logic</span><span class="tag">Boosters</span><span class="tag">Offline play</span></div>
+            <a class="app-link" href="https://play.google.com/store/apps/details?id=com.garaitapas2atgmaildotcom.braintaptiles" target="_blank" rel="noopener">Find on Google Play <span>↗</span></a>
           </div>
         </article>
       </div>
